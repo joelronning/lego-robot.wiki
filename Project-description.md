@@ -17,17 +17,13 @@ Roboten kör i en korridor. Korridorens bredd är minst 150 cm och högst 400 cm
 
 Roboten ska starta ca 50 cm från en vägg i en korridor i en slumpmässig riktning (d v s i en riktning som ni inte får välja själva). Roboten ska kunna genomföra fyra olika uppdrag:
 
+1. Leverera ett paket till en plats 250 cm åt höger längs väggen, 0 - 30 cm från väggen.
 
-            1.    Leverera ett paket till en plats 250 cm åt höger längs väggen, 0 - 30 cm från väggen.
+2. Leverera ett paket till en plats 250 cm åt vänster längs väggen, 0 - 30 cm från väggen.
 
+3. Leverera ett paket till en plats 250 cm åt höger, tvärs över korridoren, 0 - 30 cm från väggen på andra sidan korridoren.
 
-            2.    Leverera ett paket till en plats 250 cm åt vänster längs väggen, 0 - 30 cm från väggen.
-
-
-            3.    Leverera ett paket till en plats 250 cm åt höger, tvärs över korridoren, 0 - 30 cm från väggen på andra sidan korridoren.
-
-
-            4.    Leverera ett paket till en plats 250 cm åt vänster, tvärs över korridoren, 0 - 30 cm från väggen på andra sidan korridoren.
+4. Leverera ett paket till en plats 250 cm åt vänster, tvärs över korridoren, 0 - 30 cm från väggen på andra sidan korridoren.
 
 Precis innan varje uppdrag börjar får någon ur projektgruppen placera paketet på roboten. Paketet följer sedan med roboten till rätt destination enligt uppdraget. Vid destinationen ska roboten lasta av paketet och lämna det på golvet.
 
@@ -37,19 +33,15 @@ Demonstration av projektuppgiften görs på olika tider och platser i Electrum, 
 
 ## Should-krav
 
-
-            1.    Efter genomförd leverans bör roboten återvända till utgångsplatsen och vara klar för nästa leverans.
+1. Efter genomförd leverans bör roboten återvända till utgångsplatsen och vara klar för nästa leverans.
 
 ## Could-krav
 
+1. Roboten läser in leveransadress i form av streckkod, som anger uppdragsnummer 1, 2, 3 eller 4.
 
-            1.    Roboten läser in leveransadress i form av streckkod, som anger uppdragsnummer 1, 2, 3 eller 4.
+2. Roboten levererar till verkliga kontorsrum eller lärosalar i Electrumhuset.
 
-
-            2.    Roboten levererar till verkliga kontorsrum eller lärosalar i Electrumhuset.
-
-
-            3.    Det finns något "enkelt" sätt att lära roboten (lägga till) nya leveransadresser.
+3. Det finns något "enkelt" sätt att lära roboten (lägga till) nya leveransadresser.
 
  
 
