@@ -3,14 +3,6 @@ NEW: Check the "Suppress top comment" option to remove this info from the output
 
 Conversion time: 0.257 seconds.
 
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
 Conversion notes:
 
 * Docs to Markdown version 1.0β31
@@ -18,11 +10,9 @@ Conversion notes:
 * Source doc: Projektuppgift: Lego-robot
 ----->
 
+Projektuppgiften går ut på att bygga en LEGO-robot som ska dela ut post. Varje grupp bygger och programmerar en egen robot. Uppgiftens beskrivning följer MoSCoW-modellen enligt följande.
 
-**Projektuppgift: Lego-robot**
-
-Projektuppgiften går ut på att bygga en LEGO-robot som ska dela ut post. Varje grupp bygger och programmerar en egen robot. Uppgiften är följande.
-
+## Must-krav
 Roboten kör i en korridor. Korridorens bredd är minst 150 cm och högst 400 cm. Väggarna är huvudsakligen släta. Det kan dock finnas eluttag, glasade partier, golvlister och annat, så att bredden varierar något. Bredden är dock alltid inom de givna minimi- och maximimåtten.
 
 Roboten ska starta ca 50 cm från en vägg i en korridor i en slumpmässig riktning (d v s i en riktning som ni inte får välja själva). Roboten ska kunna genomföra fyra olika uppdrag:
@@ -45,14 +35,12 @@ Det paket som ska levereras är kurslitteraturen i denna kurs, det vill säga bo
 
 Demonstration av projektuppgiften görs på olika tider och platser i Electrum, Kista. Tider och platser för olika projektgrupper meddelas senare.
 
-**Kraven ovan är "Must" enligt MoSCoW-modellen.**
-
-**"Should"-krav**
+## Should-krav
 
 
             1.    Efter genomförd leverans bör roboten återvända till utgångsplatsen och vara klar för nästa leverans.
 
-**"Could"-krav**
+## Could-krav
 
 
             1.    Roboten läser in leveransadress i form av streckkod, som anger uppdragsnummer 1, 2, 3 eller 4.
@@ -65,6 +53,6 @@ Demonstration av projektuppgiften görs på olika tider och platser i Electrum, 
 
  
 
-Åtagandetriangeln och MoSCoW-modellen
+## Åtagandetriangeln och MoSCoW-modellen
 
 Lås inte alla hörnen i åtagandetriangeln.
