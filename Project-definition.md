@@ -21,8 +21,6 @@ Conversion notes:
 ----->
 
 
-# Projektdefinition
-
 ## Bakgrund (syfte, översikt)
 
 Detta projekt är en gruppuppgift i en inledande kurs på högskoleingenjörsprogrammet med inriktning datateknik. Främsta syftet med projektet är att öva på att arbeta i grupp på bästa sätt med hjälp av teoretiska kunskaper, metoder och modeller som kan hämtas ur kurslitteraturen “Arbeta i projekt - individen, gruppen, ledaren”. 
