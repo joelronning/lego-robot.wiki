@@ -1,0 +1,1 @@
+![](https://github.com/joelronning/lego-robot/blob/main/.wiki-content/Gantt-schema.png)
