@@ -1,1 +1,1 @@
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vQa1Gv9hbD9DLSKPwB1VW6c9V-R81TwgX8JILxsTokH76ySh6Lv70rLqzZ4NrS1oQ/pub?embedded=true"></iframe>
+![Image of WBS](https://github.com/joelronning/lego-robot/blob/main/.wiki-content/image1.png)
