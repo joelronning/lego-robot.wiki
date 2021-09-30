@@ -1,6 +1,6 @@
-Välkommen till lego-robot-wiki!
+# Välkommen till lego-robot-wiki!
 
-Här hittar du information om lego-robot-projektet av projektgrupp 4!
+### Här hittar du information om lego-robot-projektet av projektgrupp 4!
 
 [[Projektbeskrivning]]
 
